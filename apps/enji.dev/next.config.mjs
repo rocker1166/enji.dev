@@ -35,6 +35,11 @@ const nextConfig = {
         },
       ],
     },
+    {
+      // opens in the browser, but "Save as" gives a proper file name
+      source: '/resume.pdf',
+      headers: [{ key: 'Content-Disposition', value: 'inline; filename="Suman_Jana_Resume.pdf"' }],
+    },
   ],
   pageExtensions: ['ts', 'tsx', 'js', 'jsx', 'md', 'mdx'],
   reactStrictMode: true,
