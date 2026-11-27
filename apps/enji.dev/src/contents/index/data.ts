@@ -83,7 +83,7 @@ export const STATS = [
   {
     value: 50,
     suffix: 'K+',
-    label: 'sign-ups on Karmyug AI, which I built alone',
+    label: 'sign-ups on Karmyug AI, built alone, zero marketing',
   },
   {
     value: 62,
@@ -128,7 +128,7 @@ export const WORK = [
     blurb:
       'People record voice tasks on their phones in their own language and get paid. I built all of it: site, worker app, admin and API.',
     points: [
-      '50K+ sign-ups, 8,000+ in the first 4 days',
+      '50K+ sign-ups, no marketing, 700+ a day',
       '4 apps and a 200-route API in ~4 weeks',
       'Load test: 80 recorders at once, 0 errors',
     ],
