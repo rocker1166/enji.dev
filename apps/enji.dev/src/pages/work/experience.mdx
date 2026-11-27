@@ -5,51 +5,37 @@ caption: Work
 layout: PageWithMDX
 ---
 
-Full-stack engineer and co-founder. I lead engineering at DynoWeb and Deksie, built Karmyug AI on my own, run Yantratools, and I'm CTO at Kaafila. I ship end to end: from system design to production, and I stay on call for what I ship.
+Full-stack + AI engineer who takes products from zero to production alone. I was founding engineer at DynoWeb, built Karmyug AI on my own and ran Yantratools; on the side I'm co-founder & CTO at Deksie and CTO at Kaafila. I ship end to end: from system design to production, and I stay on call for what I ship.
 
 ---
 
 ## Professional Experience
 
-**DYNOWEB** (Remote)
-_Co-founder & CTO_ · February 2026 - Present
+**KARMYUG AI** (Remote, India)
+_Freelance Full-Stack Engineer, sole engineer_ · September 2026 - Present
 
-- Lead engineering on an AI conversion-optimisation app for Shopify: session replays, heatmaps, an AI agent, popups and SEO autopilot. Installed on 74 stores.
+- Built an AI training-data platform end to end in about 4 weeks: public site, worker PWA, admin panel and a NestJS API (37 models, 200+ routes).
+- 50K+ sign-ups since the October 2026 launch, 8,000+ of them in the first 4 days. Load-tested 80 concurrent recorders: 1,807 recordings in 90 seconds, 0 errors.
+- Moved the live platform (API, website and database, ~4,000 users) from Supabase and Vercel to GCP Cloud Run and Cloud SQL with about 10 minutes of downtime and no data lost.
+- Built browser and server audio QC, KYC, fraud signals and payouts.
+- **Tech Stack:** Next.js, NestJS, Prisma, Postgres, GCP, Python, faster-whisper.
+
+**DYNOWEB** (Remote, India)
+_Founding Engineer_ · February 2026 - November 2026
+
+- Led engineering on an AI conversion-optimisation app for Shopify: session replays, heatmaps, an AI agent, popups and SEO autopilot. Installed on 74 stores.
 - Wrote ~70% of 3,000 commits and shipped 150 releases in 5 months.
 - Built the tracking pipeline (1.3M+ click events a month), revenue attribution, and DynoAgent, a Gemini tool-calling agent with approval and one-call undo, also exposed as an MCP server with OAuth 2.1.
 - Built canary deploys on GCP Cloud Run with auto-rollback; removed stale revisions that were 67% of the Cloud Run bill and cut the image registry from 127 GiB to 35 GB.
 - **Tech Stack:** TypeScript, React Router, Prisma, Postgres, GCP, Vercel AI SDK, Gemini, GitHub Actions.
 
-**DEKSIE · CtrlZed** (Remote)
-_Co-founder & CTO_ · December 2025 - Present
+**YANTRATOOLS** (Remote, India)
+_Freelance Platform Engineer_ · September 2026 - November 2026
 
-- Built most of an agency operations SaaS: CRM, projects, client approvals, contracts, finance and an AI assistant (~83% of 1,361 commits).
-- Go API with 598 routes and 100 migrations; Next.js 16 app with 92 routes.
-- Designed a money-safe finance module (idempotent payments, reversal rows, derived balances, PDF invoices) and an AI assistant on read-only SQL views.
-- Led security hardening: fail-closed RBAC, SQL injection and cross-tenant fixes, a 249-finding audit fixed in 14 PRs.
-- **Tech Stack:** Go, Echo, GORM, Postgres, Next.js 16, React 19, Tailwind 4, Vertex AI.
-
-**KAAFILA** (Remote)
-_CTO · equity partner_ · October 2026 - Present
-
-- Lead the tech for a group-travel marketplace: NestJS API, React web and admin, Expo iOS and Android app (on TestFlight), Razorpay, and a Gemini voice assistant that edits live trip plans.
-- **Tech Stack:** NestJS, Drizzle, Supabase, React, Expo, Gemini, Razorpay.
-
-**KARMYUG AI** (Remote)
-_Freelance Full-Stack Engineer, sole engineer_ · September 2026 - October 2026
-
-- Built an AI training-data platform end to end in about 4 weeks: public site, worker PWA, admin panel and a NestJS API (37 models, 200+ routes).
-- 8,000+ workers signed up within about 4 days of launch. Load-tested 80 concurrent recorders: 1,807 recordings in 90 seconds, 0 errors.
-- Moved the live platform (API, website and database, ~4,000 users) from Supabase and Vercel to GCP Cloud Run and Cloud SQL with about 10 minutes of downtime and no data lost.
-- Built browser and server audio QC, KYC, fraud signals and payouts.
-- **Tech Stack:** Next.js, NestJS, Prisma, Postgres, GCP, Python, faster-whisper.
-
-**YANTRATOOLS** (Remote)
-_Freelance Platform Engineer_ · September 2026 - Present
-
-- Run a live tools marketplace with 62K+ customers and 2,800+ products.
+- Ran a live tools marketplace with 62K+ customers and 2,800+ products.
 - Built the whole seller side: Angular seller portal, 100+ seller API routes, a shared wallet ledger, and an Expo Android seller app with push and OTA updates.
-- Added backups (snapshots, nightly verified MongoDB dumps to S3, restore drills) and CI/CD for 4 apps with atomic releases and self-reverting health checks. Integrated Bigship shipping.
+- Took it from no backups to snapshots, nightly verified MongoDB dumps to S3 and restore drills; added CI/CD for 4 apps with atomic releases and self-reverting health checks. Integrated Bigship shipping.
+- Found from order data that sales drop at the ₹10K cash-on-delivery limit, not at the payment gateway.
 - **Tech Stack:** Node.js, Express, MongoDB, Angular, Expo, AWS, GitHub Actions.
 
 **FLUXMAP** (Remote, Dubai)
@@ -60,14 +46,26 @@ _Full Stack Developer_ · October 2025 - November 2025
 - Integrated the Stripe payment API.
 - **Tech Stack:** TypeScript, Next.js, PostgreSQL, NestJS, Stripe API, GitHub Actions.
 
-**LINEUPX** (Remote, India)
-_Frontend Developer_ · May 2025 - October 2025
+## Ventures (part-time)
 
-- Built frontend features and pixel-perfect UI from Figma designs.
-- **Tech Stack:** TypeScript, Next.js, Tailwind CSS, Figma.
+**DEKSIE · CtrlZed** (Remote)
+_Co-founder & CTO_ · December 2025 - Present
+
+- Built most of an agency operations SaaS: CRM, projects, client approvals, contracts, finance and an AI assistant (~83% of 1,361 commits).
+- Go API with 598 routes and 100 migrations; Next.js 16 app with 92 routes.
+- Designed a money-safe finance module (idempotent payments, reversal rows, derived balances, PDF invoices) and an AI assistant on read-only SQL views.
+- Led security hardening: fail-closed RBAC, SQL injection and cross-tenant fixes, a 249-finding audit fixed in 14 PRs.
+- **Tech Stack:** Go, Echo, GORM, Postgres, Next.js 16, React 19, Tailwind 4, Vertex AI.
+
+**KAAFILA** (Remote, India)
+_CTO · equity partner_ · October 2026 - Present
+
+- Lead the tech for a group-travel marketplace: NestJS API, React web and admin, Expo iOS and Android app (on TestFlight) and Razorpay.
+- Built a Gemini voice and text assistant that edits a live trip plan and reads PDF, Word, Excel and photo attachments.
+- **Tech Stack:** NestJS, Drizzle, Supabase, React, Expo, Gemini, Razorpay.
 
 **LASTMINUTEENGINEERING** (Kolkata, India)
-_Lead Developer / Co-founder_ · May 2024 - Present
+_Lead Developer / Co-founder_ · May 2024 - November 2026
 
 - Co-founded and built an ed-tech platform serving 11k+ active users, 5k+ YouTube subscribers, and 1M+ page views.
 - AI-powered notes, topic-specific video recommendations, and practice questions.
@@ -78,4 +76,4 @@ _Lead Developer / Co-founder_ · May 2024 - Present
 - **100agentdev Winner:** Won $1,500 in an international hackathon (600+ teams) — built IntelliSupply, an AI agent system for supply chain resilience.
 - **HackFest 1st Runner Up:** Secured 2nd position at HackFest organized by IIT Dhanbad — built Tickease, a mobile-first event management platform.
 - **FrostHacks:** Built ClassPilot, an AI-powered RAG tutor with voice interaction and interactive canvas.
-- **5,371 GitHub contributions** in the last 12 months.
+- **6,900+ GitHub contributions** in the last 12 months.

@@ -13,14 +13,14 @@ const getHomeStructuredData = () => {
       name: 'Suman Jana',
       url: baseUrl,
       description:
-        'Full-stack engineer and co-founder. Lead engineering at DynoWeb and Deksie, built Karmyug AI (8,000+ workers in 4 days), run Yantratools (62K+ customers), CTO at Kaafila.',
+        'Full-stack + AI engineer. Built Karmyug AI solo (50K+ sign-ups), founding engineer at DynoWeb, ran Yantratools (62K+ customers), co-founder & CTO at Deksie.',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'Person',
       name: 'Suman Jana',
       url: baseUrl,
-      jobTitle: 'Full-Stack Engineer & Co-founder',
+      jobTitle: 'Full-Stack + AI Engineer',
       sameAs: [
         'https://github.com/rocker1166',
         'https://www.linkedin.com/in/suman-jana-dev',
@@ -34,9 +34,9 @@ function Index() {
   return (
     <>
       <Head
-        title="Suman Jana · Full-Stack Engineer & Co-founder"
-        description="Full-stack engineer and co-founder. Lead engineering at DynoWeb and Deksie, built Karmyug AI (8,000+ workers in 4 days), run Yantratools (62K+ customers), CTO at Kaafila."
-        ogImage={`${getBaseUrl()}/assets/images/share-card.jpg`}
+        title="Suman Jana · Full-Stack + AI Engineer"
+        description="Full-stack + AI engineer. Built Karmyug AI solo (50K+ sign-ups), founding engineer at DynoWeb, ran Yantratools (62K+ customers), co-founder & CTO at Deksie."
+        ogImage={`${getBaseUrl()}/assets/images/share-card-202611.jpg`}
         overrideTitle
         structuredData={getHomeStructuredData()}
       />

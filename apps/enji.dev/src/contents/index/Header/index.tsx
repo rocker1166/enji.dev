@@ -16,8 +16,8 @@ import type { ReactNode } from 'react';
 const EASE = [0.16, 1, 0.3, 1];
 
 const PROOF = [
-  '5 products live',
-  '8K+ users in 4 days',
+  '5 products shipped',
+  '50K+ sign-ups, built solo',
   '62K+ customers served',
 ];
 

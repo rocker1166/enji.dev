@@ -81,14 +81,14 @@ export const GALLERY = [
 
 export const STATS = [
   {
-    value: 8,
+    value: 50,
     suffix: 'K+',
-    label: 'workers joined Karmyug AI in its first ~4 days',
+    label: 'sign-ups on Karmyug AI, which I built alone',
   },
   {
     value: 62,
     suffix: 'K+',
-    label: 'customers on Yantratools, the marketplace I run',
+    label: 'customers on Yantratools, the marketplace I ran',
   },
   { value: 74, suffix: '', label: 'Shopify stores installed DynoWeb' },
   {
@@ -98,7 +98,7 @@ export const STATS = [
     decimals: 1,
   },
   { value: 150, suffix: '', label: 'DynoWeb releases shipped in 5 months' },
-  { value: 5371, suffix: '', label: 'GitHub contributions in the last year' },
+  { value: 6900, suffix: '+', label: 'GitHub contributions in the last year' },
 ];
 
 export const WORK = [
@@ -106,8 +106,8 @@ export const WORK = [
     slug: 'dynoweb',
     name: 'DynoWeb',
     kind: 'Shopify AI CRO app',
-    role: 'Co-founder & CTO',
-    period: 'Feb 2026 – now',
+    role: 'Founding Engineer',
+    period: 'Feb – Nov 2026',
     blurb:
       'Finds where a Shopify store loses sales and ships the fix: session replays, heatmaps, an AI agent, popups and SEO autopilot.',
     points: [
@@ -124,11 +124,11 @@ export const WORK = [
     name: 'Karmyug AI',
     kind: 'AI training-data platform',
     role: 'Sole engineer · freelance',
-    period: 'Sep – Oct 2026',
+    period: 'Sep 2026 – now',
     blurb:
       'People record voice tasks on their phones in their own language and get paid. I built all of it: site, worker app, admin and API.',
     points: [
-      '8,000+ workers joined in ~4 days of launch',
+      '50K+ sign-ups, 8,000+ in the first 4 days',
       '4 apps and a 200-route API in ~4 weeks',
       'Load test: 80 recorders at once, 0 errors',
     ],
@@ -158,9 +158,9 @@ export const WORK = [
     name: 'Yantratools',
     kind: 'Tools marketplace',
     role: 'Platform engineer · freelance',
-    period: 'Sep 2026 – now',
+    period: 'Sep – Nov 2026',
     blurb:
-      'A live marketplace I took over and now run. I built the whole seller side and the ops layer that keeps it safe.',
+      'A live marketplace I took over and ran. I built the whole seller side and the ops layer that keeps it safe.',
     points: [
       '62K+ customers, 2,800+ products',
       'Seller portal + Android seller app from scratch',

@@ -171,7 +171,7 @@ function SelectedWork() {
       >
         Five products.{' '}
         <span className={clsx('text-faint font-serif font-normal italic')}>
-          All in production.
+          All built end to end.
         </span>
       </h2>
       <div className={clsx('mt-10 grid gap-4', 'md:gap-6 lg:grid-cols-2')}>
