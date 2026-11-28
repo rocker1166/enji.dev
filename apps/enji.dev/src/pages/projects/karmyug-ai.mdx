@@ -73,6 +73,16 @@ Projects with pay rates, quotas and pilot batches; task upload by CSV or audio; 
 
 ---
 
+## Running the platform from Claude
+
+I built an MCP server so admins can run Karmyug by talking to Claude: "approve the pending Hindi join requests", "how many recordings failed QC this week", "reply to this worker's ticket". It has 100+ tools and its own OAuth 2.1 login with 2FA.
+
+Reading happens at once. Anything that changes live data becomes a proposal that an admin approves in the admin panel, and it then runs as that admin through the normal routes, so every role check still applies. Sensitive actions need a fresh 2FA code, and Claude never sees or sets a password.
+
+For questions the tools don't cover, Claude can run read-only SQL on its own database login. That login only sees 35 curated views, with no personal, ID or bank data. Each query runs in a read-only transaction with a timeout, a row cap and rate limits, and every call is audited. End-to-end tests include direct attack attempts against it.
+
+---
+
 ## Moving to GCP while live
 
 With about 4,000 users already signed up, I moved the whole platform from Supabase and Vercel to Google Cloud while it was running: the API, the website, the worker app and the live database. Downtime was about 10 minutes.
