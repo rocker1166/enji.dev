@@ -7,45 +7,11 @@ import track from '@/helpers/track';
 
 import {
   BADGES,
+  BOOK_CALL,
   MAILTO_HELLO,
-  MAILTO_PROJECT,
   RESUME_URL,
 } from '@/contents/index/data';
 import { Label } from '@/contents/index/Manifesto';
-
-const WORDS = ['Ship', 'Scale', 'Solve', 'Own it'];
-
-function Band() {
-  const paused = useMotionPause();
-  return (
-    <div
-      aria-hidden
-      className={clsx('border-line/10 overflow-hidden border-y py-6')}
-    >
-      {/* doubled list + margin (not gap) so the -50% loop lands exactly on the seam */}
-      <div
-        className={clsx(
-          'flex w-max animate-[marquee_28s_linear_infinite] motion-reduce:animate-none'
-        )}
-        style={{ animationPlayState: paused ? 'paused' : undefined }}
-      >
-        {[...WORDS, ...WORDS, ...WORDS, ...WORDS].map((word, i) => (
-          <span
-            // eslint-disable-next-line react/no-array-index-key -- repeated words
-            key={`${word}-${i}`}
-            className={clsx(
-              'font-display text-ink mr-[4vw] flex items-center gap-[4vw] text-[13vw] font-semibold uppercase leading-none tracking-[-0.05em]',
-              'md:text-[9vw]'
-            )}
-          >
-            {word}
-            <span className={clsx('text-accent-500 text-[0.5em]')}>✦</span>
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
 
 function Badges() {
   const paused = useMotionPause();
@@ -95,21 +61,29 @@ function Magnetic() {
       className={clsx('inline-block')}
     >
       <a
-        href={MAILTO_PROJECT}
-        onClick={() => track('email_project')}
+        href={BOOK_CALL}
+        target="_blank"
+        rel="noreferrer"
+        onClick={() => track('book_call_closing')}
         className={clsx(
           'bg-accent-600 hover:bg-accent-700 font-display flex h-36 w-36 items-center justify-center rounded-full text-center text-xl font-bold leading-tight text-white transition-colors',
           'md:h-44 md:w-44 md:text-xl'
         )}
       >
-        Start a<br />
-        project →
+        Book a<br />
+        call →
       </a>
     </m.div>
   );
 }
 
 const LINKS = [
+  {
+    label: 'Book a call',
+    href: BOOK_CALL,
+    cta: 'book_call_footer',
+    newTab: true,
+  },
   { label: 'Email', href: MAILTO_HELLO, cta: 'email_footer' },
   { label: 'Resume', href: RESUME_URL, cta: 'resume_footer', newTab: true },
   { label: 'GitHub', href: 'https://github.com/rocker1166', newTab: true },
@@ -124,10 +98,9 @@ const LINKS = [
 function Closing() {
   return (
     <section className={clsx('pt-10')}>
-      <Band />
       <Badges />
       <div className={clsx('content-wrapper pb-4 pt-16 md:pt-24')}>
-        <Label>(06) — Next</Label>
+        <Label>(05) — Next</Label>
         <div
           className={clsx(
             'flex flex-col gap-10 md:flex-row md:items-end md:justify-between'

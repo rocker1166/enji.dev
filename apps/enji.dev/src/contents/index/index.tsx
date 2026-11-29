@@ -1,6 +1,5 @@
 import clsx from 'clsx';
 
-import Capabilities from '@/contents/index/Capabilities';
 import Closing from '@/contents/index/Closing';
 import Header from '@/contents/index/Header';
 import ImpactStats from '@/contents/index/ImpactStats';
@@ -28,7 +27,6 @@ function IndexContents() {
       <ImpactStats />
       <SelectedWork />
       <Problems />
-      <Capabilities />
       <Closing />
     </div>
   );

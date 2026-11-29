@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import { m } from 'framer-motion';
 import NextImage from 'next/image';
 import Link from 'next/link';
 
@@ -19,15 +18,7 @@ function Card({ index, project }: CardProps) {
   const featured = index === 0;
 
   return (
-    <m.article
-      initial={{ opacity: 0, y: 32 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-80px' }}
-      transition={{
-        delay: featured ? 0 : (index % 2) * 0.08,
-        duration: 0.7,
-        ease: [0.16, 1, 0.3, 1],
-      }}
+    <article
       className={clsx(
         'border-line/10 bg-card group relative grid overflow-hidden rounded-[28px] border',
         featured && 'lg:col-span-2 lg:min-h-[32rem] lg:grid-cols-12'
@@ -155,7 +146,7 @@ function Card({ index, project }: CardProps) {
           )}
         />
       </Link>
-    </m.article>
+    </article>
   );
 }
 
@@ -174,6 +165,15 @@ function SelectedWork() {
           All built end to end.
         </span>
       </h2>
+      {/* answers the founder's first worry when three cards say "now" */}
+      <p
+        className={clsx(
+          'text-soft mt-6 max-w-2xl text-sm leading-relaxed md:text-base'
+        )}
+      >
+        Some of these overlap. If I join you full-time, Kaafila winds down and
+        Deksie stays a 1–2 hour evening role. Your team gets my full day.
+      </p>
       <div className={clsx('mt-10 grid gap-4', 'md:gap-6 lg:grid-cols-2')}>
         {WORK.map((project, index) => (
           <Card key={project.slug} index={index} project={project} />

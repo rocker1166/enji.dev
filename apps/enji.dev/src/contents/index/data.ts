@@ -94,11 +94,30 @@ export const STATS = [
   {
     value: 1.3,
     suffix: 'M+',
-    label: 'clicks DynoWeb tracks every month',
+    label: 'clicks DynoWeb tracked every month',
     decimals: 1,
   },
   { value: 150, suffix: '', label: 'DynoWeb releases shipped in 5 months' },
-  { value: 6900, suffix: '+', label: 'GitHub contributions in the last year' },
+  {
+    value: 11,
+    suffix: 'K+',
+    label: 'active users on LastMinuteEngineering, my first co-founded app',
+  },
+];
+
+// public repos, merged PRs only; stars rounded. PR lists: github.com/<repo>/pulls?q=author:rocker1166
+export const OPEN_SOURCE = [
+  {
+    repo: 'warmbly/warmbly',
+    about: 'Open-source cold outreach and email warmup',
+    stars: '1.1K',
+    prs: '8 PRs merged',
+    points: [
+      'Automatic inbox tagging and follow-up labels',
+      'Direct-mail analytics with opt-in tracking',
+      'IMAP reconnects and nested Gmail folder sync',
+    ],
+  },
 ];
 
 export const WORK = [
@@ -112,7 +131,7 @@ export const WORK = [
       'Finds where a Shopify store loses sales and ships the fix: session replays, heatmaps, an AI agent, popups and SEO autopilot.',
     points: [
       '74 stores installed, 1.3M+ clicks tracked a month',
-      '150 releases in 5 months, ~70% of 3,000 commits',
+      '150 releases in 5 months, 1,300+ test files',
       'AI agent + MCP server, canary deploys on Cloud Run',
     ],
     stack: ['React Router', 'Prisma', 'Postgres', 'GCP', 'Gemini', 'MCP'],
@@ -145,7 +164,7 @@ export const WORK = [
     blurb:
       'CRM, projects, client approvals, contracts, invoices and an AI assistant, in one workspace for creative agencies.',
     points: [
-      '~83% of 1,361 commits across Go and Next.js',
+      'Wrote most of the Go API and the Next.js app',
       '598 API routes, 100 migrations, 385 Go tests',
       'Money-safe finance, AI assistant, fail-closed RBAC',
     ],
@@ -181,7 +200,7 @@ export const WORK = [
     points: [
       'iOS on TestFlight, Android, web and admin',
       'Gemini voice assistant that edits live trip plans',
-      '~220 commits in 3 weeks across 4 repos',
+      'Built in 3 weeks across 4 repos',
     ],
     stack: ['NestJS', 'Drizzle', 'Expo', 'React', 'Razorpay'],
     image: '/assets/images/work/kaafila/screens.jpg',
@@ -194,6 +213,7 @@ export const PROBLEMS = [
     project: 'Karmyug AI',
     problem: 'Moved a live platform to GCP with 4,000 users on it',
     fix: 'Moved the API, the website and the live database from Supabase and Vercel to Cloud Run and a new Cloud SQL database while people were using it. Checked every table and every uploaded file before switching traffic.',
+    post: 'moving-a-live-platform-to-gcp-without-losing-data',
     result: '10 min',
     unit: 'of downtime, no data lost',
   },
@@ -208,6 +228,7 @@ export const PROBLEMS = [
     project: 'DynoWeb',
     problem: 'Cut the cloud bill by removing idle servers',
     fix: 'Two old release copies were running all day with no traffic. I removed them, halved the always-on servers and shrank the image registry from 127 GB to 35 GB.',
+    post: 'cloud-run-bill-was-paying-for-idle-servers',
     result: '67%',
     unit: 'of Cloud Run spend was idle servers',
   },
@@ -228,7 +249,6 @@ export const PROBLEMS = [
 ];
 
 export const BADGES = [
-  '100agentdev winner · 600+ teams',
   'HackFest IIT Dhanbad runner-up',
   '90K PII records cleaned, zero downtime',
   'Live GCP migration with 10 min downtime',
@@ -236,64 +256,15 @@ export const BADGES = [
   '1,807 recordings in 90 s, 0 errors',
   'Container registry 127 GiB → 35 GB',
   '249 audit findings fixed in 14 PRs',
-  '1,300+ test files on DynoWeb',
   'Restore drill passed on a 62K-customer store',
 ];
 
 export const MANIFESTO =
-  'One engineer, the whole stack. I design the system, write the code, ship it to production and stay on call when real people show up. Last week that was 8,000 of them in four days.';
-
-export const CAPABILITIES = [
-  {
-    title: 'Product & frontend',
-    proof: 'Popup editor, admin panels, 3 design systems',
-    items: [
-      'Next.js · React · React Router',
-      'Design systems & motion',
-      'Editors, dashboards, PWAs',
-    ],
-  },
-  {
-    title: 'Backend & data',
-    proof: '598-route Go API, 77-model Prisma schema',
-    items: [
-      'Go · NestJS · Node',
-      'Postgres · MongoDB · Prisma',
-      'Billing, ledgers, attribution',
-    ],
-  },
-  {
-    title: 'AI & agents',
-    proof: 'DynoAgent + MCP server, voice op assistant',
-    items: [
-      'Tool-calling agents · MCP',
-      'Gemini · Vercel AI SDK',
-      'RAG, evals, audio QC',
-    ],
-  },
-  {
-    title: 'Infra & ops',
-    proof: 'Canary deploys, 67% Cloud Run waste removed',
-    items: [
-      'GCP Cloud Run · AWS',
-      'CI/CD, rollbacks, backups',
-      'Cost, security, on-call',
-    ],
-  },
-  {
-    title: 'Mobile',
-    proof: 'Expo apps on TestFlight & Android',
-    items: ['Expo · React Native', 'Push, OTA updates', 'Offline-first flows'],
-  },
-];
+  'One engineer, the whole stack. I design the system, write the code, ship it to production and stay on call when real people show up. At launch that was 8,000 of them in four days.';
 
 export const EMAIL = 'sumanjanaled@gmail.com';
 export const RESUME_URL = '/resume.pdf';
+export const BOOK_CALL = 'https://cal.com/suman-jana-luwser/30min';
 export const MAILTO_HELLO = `mailto:${EMAIL}?subject=${encodeURIComponent(
   'Hello from sumanlabs.in'
-)}`;
-export const MAILTO_PROJECT = `mailto:${EMAIL}?subject=${encodeURIComponent(
-  'Project for Suman'
-)}&body=${encodeURIComponent(
-  'What are you building, and what is broken or missing?\n\nTimeline:\nLinks:\n'
 )}`;

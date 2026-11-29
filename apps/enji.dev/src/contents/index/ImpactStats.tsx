@@ -1,36 +1,22 @@
 import clsx from 'clsx';
-import { m, useInView } from 'framer-motion';
-import { useRef } from 'react';
-
-import CountUp from '@/components/CountUp';
 
 import { STATS } from '@/contents/index/data';
+import GitHubActivity from '@/contents/index/GitHubActivity';
 import { Label } from '@/contents/index/Manifesto';
 
 function ImpactStats() {
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true, margin: '-120px' });
-
   return (
     <section className={clsx('content-wrapper pb-20 md:pb-28')}>
       <Label>(02) — By the numbers</Label>
       <div
-        ref={ref}
         className={clsx(
           'border-line/10 grid grid-cols-2 border-t',
           'md:grid-cols-3'
         )}
       >
         {STATS.map(({ value, suffix, label, decimals }, i) => (
-          <m.div
+          <div
             key={label}
-            initial={{ opacity: 0, y: 30 }}
-            animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{
-              delay: i * 0.08,
-              duration: 0.7,
-              ease: [0.16, 1, 0.3, 1],
-            }}
             className={clsx(
               'border-line/10 border-b py-8 pr-4',
               'md:py-12 md:pr-8',
@@ -45,7 +31,7 @@ function ImpactStats() {
                 'md:text-7xl lg:text-8xl'
               )}
             >
-              {inView ? <CountUp from={0} to={value} decimals={decimals} /> : 0}
+              {decimals ? value.toFixed(decimals) : value}
               <span className={clsx('text-accent-600 dark:text-accent-500')}>
                 {suffix}
               </span>
@@ -57,9 +43,10 @@ function ImpactStats() {
             >
               {label}
             </p>
-          </m.div>
+          </div>
         ))}
       </div>
+      <GitHubActivity />
     </section>
   );
 }

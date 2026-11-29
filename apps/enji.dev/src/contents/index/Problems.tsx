@@ -1,24 +1,8 @@
 import clsx from 'clsx';
-import { m } from 'framer-motion';
+import Link from 'next/link';
 
 import { PROBLEMS } from '@/contents/index/data';
 import { Label } from '@/contents/index/Manifesto';
-
-const EASE = [0.16, 1, 0.3, 1];
-
-// the result rides the row's own in-view trigger, so it can never miss its cue
-const row = {
-  hide: { opacity: 0, y: 28 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.7, ease: EASE } },
-};
-const figure = {
-  hide: { opacity: 0, scale: 0.9 },
-  show: {
-    opacity: 1,
-    scale: 1,
-    transition: { delay: 0.15, duration: 0.8, ease: EASE },
-  },
-};
 
 function Problems() {
   return (
@@ -36,13 +20,9 @@ function Problems() {
         </span>
       </h2>
       <ol className={clsx('border-line/10 mt-10 border-t')}>
-        {PROBLEMS.map(({ project, problem, fix, result, unit }, i) => (
-          <m.li
+        {PROBLEMS.map(({ project, problem, fix, post, result, unit }, i) => (
+          <li
             key={problem}
-            variants={row}
-            initial="hide"
-            whileInView="show"
-            viewport={{ once: true, margin: '-80px' }}
             className={clsx(
               'border-line/10 hover:bg-line/[0.03] group relative grid gap-4 border-b py-6 transition-colors duration-300',
               'md:grid-cols-12 md:gap-8 md:py-7'
@@ -83,6 +63,16 @@ function Problems() {
               >
                 {fix}
               </p>
+              {post && (
+                <Link
+                  href={`/blog/${post}`}
+                  className={clsx(
+                    'text-accent-700 dark:text-accent-400 mt-3 inline-flex min-h-[44px] items-center font-mono text-[11px] uppercase tracking-[0.16em] underline-offset-4 hover:underline'
+                  )}
+                >
+                  Read the write-up →
+                </Link>
+              )}
             </div>
             <div
               className={clsx(
@@ -90,15 +80,14 @@ function Problems() {
                 'md:col-span-4 md:flex-col md:items-end md:gap-1 md:text-right'
               )}
             >
-              <m.span
-                variants={figure}
+              <span
                 className={clsx(
                   'font-display text-accent-600 dark:text-accent-500 origin-left whitespace-nowrap text-4xl font-semibold tracking-[-0.04em]',
                   'md:origin-right md:text-5xl'
                 )}
               >
                 {result}
-              </m.span>
+              </span>
               <span
                 className={clsx(
                   'text-faint font-mono text-[11px] uppercase leading-relaxed tracking-[0.12em]'
@@ -107,7 +96,7 @@ function Problems() {
                 {unit}
               </span>
             </div>
-          </m.li>
+          </li>
         ))}
       </ol>
     </section>

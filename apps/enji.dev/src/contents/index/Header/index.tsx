@@ -7,7 +7,8 @@ import useMotionPause, { setMotionPaused } from '@/hooks/useMotionPause';
 
 import track from '@/helpers/track';
 
-import { MAILTO_HELLO, RESUME_URL } from '@/contents/index/data';
+import { BOOK_CALL, MAILTO_HELLO, RESUME_URL } from '@/contents/index/data';
+import { HeroStrip } from '@/contents/index/GitHubActivity';
 import GalleryTunnel from '@/contents/index/Header/GalleryTunnel';
 import { introDelay } from '@/contents/index/Intro';
 
@@ -19,6 +20,7 @@ const PROOF = [
   '5 products shipped',
   '50K+ sign-ups, built solo',
   '62K+ customers served',
+  '100AgentDev winner',
 ];
 
 function Line({ children, delay }: { children: ReactNode; delay: number }) {
@@ -79,7 +81,7 @@ function Meta({ delay }: { delay: number }) {
             Suman Jana
           </div>
           <div className={clsx('text-soft text-xs')}>
-            Full-stack engineer · Co-founder &amp; CTO
+            Full-stack + AI engineer · shipping since 2024
           </div>
         </div>
       </div>
@@ -100,7 +102,7 @@ function Meta({ delay }: { delay: number }) {
           )}
         />
         <span className={clsx('text-ink font-medium')}>
-          Open to full-time roles
+          Open to remote full-time roles
           <span className={clsx('hidden sm:inline')}> &amp; contracts</span>
         </span>
       </div>
@@ -171,7 +173,7 @@ function Header() {
             )}
           >
             Product, backend, AI, infra and mobile, designed, shipped and run by
-            me. Co-founder &amp; CTO at Deksie and DynoWeb, CTO at Kaafila.
+            me. Co-founder &amp; CTO at Deksie, founding engineer at DynoWeb.
           </p>
           <ul
             className={clsx(
@@ -186,11 +188,23 @@ function Header() {
           </ul>
           <div className={clsx('mt-6 flex flex-wrap justify-center gap-3')}>
             <a
-              href={MAILTO_HELLO}
-              onClick={() => track('email_hero')}
+              href={BOOK_CALL}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => track('book_call_hero')}
               className={clsx(
                 'bg-ink text-page inline-flex min-h-[48px] items-center rounded-full px-6 text-sm font-semibold transition',
                 'hover:bg-accent-700 dark:hover:bg-accent-500 hover:text-white'
+              )}
+            >
+              Book a 30-min call
+            </a>
+            <a
+              href={MAILTO_HELLO}
+              onClick={() => track('email_hero')}
+              className={clsx(
+                'border-line/20 text-ink inline-flex min-h-[48px] items-center rounded-full border px-6 text-sm font-semibold transition',
+                'hover:border-accent-600 dark:hover:border-accent-500'
               )}
             >
               Email me
@@ -208,6 +222,7 @@ function Header() {
               Resume (PDF)
             </a>
           </div>
+          <HeroStrip />
         </m.div>
       </div>
       <m.div
